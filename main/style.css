@@ -1,0 +1,335 @@
+body,
+html {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: white;
+
+
+}
+
+/*indexpage*/
+
+.width-100 {
+    width: 100%;
+    float: left;
+    color: white;
+    font-size: 25px;
+    font-style: bold;
+}
+
+.container {
+    width: 1500px;
+    margin: 0px auto;
+}
+
+.top-header {
+    background: blue;
+    padding: 5px 0px;
+    border-bottom: 1px solid #313131;
+}
+
+.news-list {
+    background: white;
+    color: red;
+    padding: 6px;
+    font-size: 20px;
+}
+
+.headquote {
+    font-style: italic;
+}
+
+
+.full-img {
+    width: 100%;
+    height: 600px;
+
+}
+
+/*link nav*/
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+/* NAV LINKS */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+}
+
+/* LINK STYLE */
+nav ul li a {
+    list-style: none;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+
+nav img {
+    width: 10px;
+    /* SMALL SIZE */
+    height: 10px;
+    ;
+}
+
+/* ICON SPACING */
+nav ul li a i {
+    margin-right: 8px;
+
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+    color: brown;
+}
+
+.container .header nav {
+    display: flex;
+    width: 100%;
+    height: 30px;
+    background-color: lightgray;
+}
+
+.container .header nav li {
+    list-style-type: none;
+    padding: 8px;
+}
+
+.container .header nav li a {
+    text-decoration: none;
+    color: black;
+}
+
+
+/* Support section */
+.support {
+    padding: 30px;
+}
+
+.support h1 {
+    color: royalblue;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.support-box {
+    background-color: white;
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 5px;
+    width: 80%;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.support-box h2 {
+    color: black;
+    margin-bottom: 10px;
+}
+
+.support-box p {
+    color: black;
+    line-height: 1.6;
+}
+
+.support-box i {
+    color: #1e40af;
+    margin-right: 8px;
+}
+
+
+/* CSS ABOUT DATA */
+.about-data {
+    margin: 20px;
+    padding: 60px;
+    background-color: rgb(251, 201, 140);
+    width: 80%vh;
+}
+
+.about-data p {
+    padding: 10px;
+    font-weight: bold;
+}
+
+/* SERVICES SECTION */
+.services {
+    padding: 40px;
+    background-color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Section title */
+.services h2 {
+    color: blue;
+    margin-bottom: 10px;
+    font-size: 22px;
+    border-left: 5px solid;
+    padding-left: 10px;
+}
+
+/* Service box */
+.service-card {
+    background-color: rgb(237, 119, 119);
+    padding: 20px 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* List style */
+.service-card ul {
+    margin-top: 10px;
+    padding-left: 20px;
+}
+
+.service-card ul li {
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: black;
+    line-height: 1.6;
+}
+
+.hero {
+    padding: 50px;
+    text-align: center;
+    background-color: white;
+}
+
+.hero h2 {
+    color: royalblue;
+    font-size: 30px;
+
+}
+
+
+.hero p {
+    font-size: 20px;
+    color: red;
+    background: yellow;
+    padding: 5px;
+}
+
+.container {
+    width: 1500px;
+    margin: 0px auto;
+}
+
+.career {
+    background: gray;
+    padding: 20px;
+}
+
+.career h1 {
+    color: blue;
+
+}
+
+.career p {
+    font-size: 16px;
+}
+
+.career ul li {
+    margin: 5px;
+}
+
+
+
+/* FOOTER */
+footer {
+    background-color: rgb(84, 84, 252);
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* Aluminia*/
+.alumni-row {
+    display: flex;
+    justify-content: flex-start;
+    padding: 2px;
+}
+
+.data2 .container {
+    width: 200px;
+    background-color: rgb(250, 204, 204);
+    border: 2px solid blue;
+    padding: 20px;
+    text-align: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: 20px;
+}
+
+.data2 img {
+    height: 80px;
+    width: 30%;
+    border: 1px solid grey;
+}
+
+.data2 .content {
+    font-size: smaller;
+}
+
+
+/*contact*/
+
+.contact {
+    padding: 20px;
+    background-color: lightgray;
+}
+
+.contact h1 {
+    color: blue;
+}
+
+.contact p {
+    font-size: 16px;
+}
+
+/*Register*/
+. .register h1 {
+    text-align: center;
+    color: blue;
+}
+
+/* Labels */
+.register label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* Input Fields */
+.register input {
+    width: 40%;
+    padding: 7px;
+    margin-top: 5px;
+    border: 1px solid lightgray;
+    border-radius: 3px;
+}
+
+/* Button */
+.register button {
+    width: 10%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: blue;
+    color: white;
+    border: none;
+
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+/* Button hover */
+.register button:hover {
+    background-color: red;
+}
